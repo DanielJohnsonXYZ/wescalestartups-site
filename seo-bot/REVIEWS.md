@@ -6,7 +6,6 @@ Search verdicts need 3 weeks, citation verdicts 4. Judge on: non-brand clicks to
 
 | Run | Site | Page | Change (commit) | Baseline (short) | Search review | Citation review |
 | --- | --- | --- | --- | --- | --- | --- |
-| 49 | WSS | /when-growth-plateaus | five-check stall diagnosis + FAQ (`230f76a`) | 0 impr 90d; Perplexity #8 absent | done (inconclusive) | 2026-12-03 |
 | 50 | WSS | /services/growth-diagnosis | buyer TL;DR, inconsistent-pipeline FAQ, meta (`67004e7`) | ChatGPT top AI landing; 0 clicks 28d; Perplexity #6 absent | done (no effect) | 2026-12-04 |
 | 54 | WSS | /about | working-with-WSS section, 15 years (`6950d2b`) | 28d 2 clicks / 186 @5.0; Perplexity #5 absent | 2026-12-04 | 2026-12-11 |
 | 51 | WSS | /services/acquisition-system-build | buyer TL;DR, acquisition-system FAQ, meta (`2e84171`) | 0 clicks 28d, 52 impr @42.8; Perplexity #10 absent | done (no effect) | 2026-12-07 |
@@ -22,9 +21,10 @@ Search verdicts need 3 weeks, citation verdicts 4. Judge on: non-brand clicks to
 | 62 | djx | /resources/fractional-cmo-vs-full-time-cmo/ | year-one cost title/meta/TL;DR, NI 15%, director FAQ (`76b0dea`) | 28d 0 clicks / 732 @12.7 | 2026-12-22 | 2026-12-29 |
 | 63 | djx | /resources/fractional-cmo-vs-agency/ | cost-and-fit title/meta/TL;DR, WSS pricing link (`81c99cd`) | 28d 0 clicks / 141 @8.8; AI Mode + Perplexity #7 absent | 2026-12-23 | 2026-12-30 |
 | 64 | djx→WSS | djx /resources/fractional-cmo-cost-uk/ 301 to WSS /insights/fractional-cmo-cost-uk | redirect + internal links moved (djx `9691c38`, `9a3048b`) | djx page 28d 0 clicks / 365 @11.9; WSS guide clicks in same window | 2026-12-23 | 2026-12-30 |
+| 65 | WSS | /when-growth-plateaus | in-page links to /services/growth-diagnosis (£2k–£4k) and /pricing (`f8c7895`) | 28d 4 sessions, 0 cta_click/book_call; GSC 0 clicks / 9 impr; AI Mode #8 cites page (5 refs), Perplexity #8 absent | 2026-12-24 | 2026-12-31 |
 
 ## Decisions waiting on a review date
 - Run 62 and 63 djx comparison pages: if still 0 clicks at review, 301 them to WSS (vs-agency to /fractional-cmo-vs-agency; vs-full-time needs a WSS page or a section first). Decided 12-02 (run 64): consolidate on WSS step by step, cost guide first.
 
 ## Growth-bot locks
-Read OPEN rows in `growth-bot/EXPERIMENTS.md` every run. None open on 2026-12-02.
+Read OPEN rows in `growth-bot/EXPERIMENTS.md` every run. None open on 2026-12-03.

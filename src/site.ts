@@ -159,6 +159,8 @@ export const strategicPageRelatedInsights: Partial<Record<string, readonly { hre
     { href: "/insights/acquisition-system-beats-channel-sprawl", label: "Acquisition system vs channel sprawl" }
   ],
   "/when-growth-plateaus": [
+    { href: "/services/growth-diagnosis", label: "Growth Diagnosis: the stall diagnosed in one week, £2k–£4k" },
+    { href: "/pricing", label: "Prices for every engagement" },
     { href: "/insights/pipeline-plateau-post-pmf", label: "Pipeline plateau after PMF" },
     { href: "/insights/systems-vs-activity-retainers", label: "Systems vs activity retainers" },
     { href: "/experimentation", label: "Experimentation discipline" },

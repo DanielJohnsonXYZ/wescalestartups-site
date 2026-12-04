@@ -6,8 +6,7 @@ Search verdicts need 3 weeks, citation verdicts 4. Judge on: non-brand clicks to
 
 | Run | Site | Page | Change (commit) | Baseline (short) | Search review | Citation review |
 | --- | --- | --- | --- | --- | --- | --- |
-| 50 | WSS | /services/growth-diagnosis | buyer TL;DR, inconsistent-pipeline FAQ, meta (`67004e7`) | ChatGPT top AI landing; 0 clicks 28d; Perplexity #6 absent | done (no effect) | 2026-12-04 |
-| 54 | WSS | /about | working-with-WSS section, 15 years (`6950d2b`) | 28d 2 clicks / 186 @5.0; Perplexity #5 absent | 2026-12-04 | 2026-12-11 |
+| 54 | WSS | /about | working-with-WSS section, 15 years (`6950d2b`) | 28d 2 clicks / 186 @5.0; Perplexity #5 absent | done (no effect) | 2026-12-11 |
 | 51 | WSS | /services/acquisition-system-build | buyer TL;DR, acquisition-system FAQ, meta (`2e84171`) | 0 clicks 28d, 52 impr @42.8; Perplexity #10 absent | done (no effect) | 2026-12-07 |
 | 55 | WSS | /facts/daniel-johnson (+ /workshops) | 15 years, quick facts, who-he-works-with FAQ (`303dd50`) | 28d 0 clicks / 14 @4.6; Perplexity #9 absent | 2026-12-07 | 2026-12-14 |
 | 52 | WSS | /services/fractional-cmo | how-to-choose TL;DR + FAQ, meta (`ba95d16`) | 0 clicks 28d, 114 impr @38.1; Perplexity #1 absent | done (no effect) | 2026-12-08 |
@@ -27,4 +26,4 @@ Search verdicts need 3 weeks, citation verdicts 4. Judge on: non-brand clicks to
 - Run 62 and 63 djx comparison pages: if still 0 clicks at review, 301 them to WSS (vs-agency to /fractional-cmo-vs-agency; vs-full-time needs a WSS page or a section first). Decided 12-02 (run 64): consolidate on WSS step by step, cost guide first.
 
 ## Growth-bot locks
-Read OPEN rows in `growth-bot/EXPERIMENTS.md` every run. None open on 2026-12-03.
+Read OPEN rows in `growth-bot/EXPERIMENTS.md` every run. None open on 2026-12-04.

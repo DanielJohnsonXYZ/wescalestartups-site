@@ -61,7 +61,7 @@ export const siteConfig = {
   podcastDescription:
     "Luck Doesn't Scale explores what AI means for startup growth in practice: which old assumptions are breaking, what AI makes possible, what remains uniquely human, and what leaders should do differently. Hosted by Daniel Johnson, founder of We Scale Startups.",
   /** Newsletter, single name, description, and cadence sitewide. */
-  newsletterName: "The Growth Bottleneck",
+  newsletterName: "Luck Doesn't Scale",
   newsletterDescription: "One practical note on SaaS pipeline, positioning, and founder-led growth systems.",
   newsletterFrequencyLine: "Biweekly, one note you can act on.",
   email: "daniel@wescalestartups.com",
@@ -183,7 +183,7 @@ export const resourcesRelatedReading: readonly { href: string; label: string }[]
   { href: "/insights/what-a-growth-report-should-answer", label: "What a growth report should answer" },
   { href: "/insights/make-ai-search-visibility-citable", label: "Make AI search visibility citable" },
   { href: "/growth-course", label: "Free growth course" },
-  { href: "/newsletter", label: siteConfig.newsletterName },
+  { href: "/newsletter", label: `${siteConfig.newsletterName} newsletter` },
   { href: "/reports", label: "Report formats hub" }
 ];
 

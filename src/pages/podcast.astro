@@ -18,7 +18,7 @@ const podcastFaqs = [
   },
   {
     question: "Where can I watch or listen?",
-    answer: `Subscribe on YouTube at ${siteConfig.podcastYoutubeHandle}. Spotify and Apple Podcasts will go live with episode one. Join ${siteConfig.newsletterName} on this site if you want one email when the audio feed is ready.`
+    answer: `Subscribe on YouTube at ${siteConfig.podcastYoutubeHandle}. Spotify and Apple Podcasts will go live with episode one. Join the ${siteConfig.newsletterName} newsletter on this site if you want one email when the audio feed is ready.`
   },
   {
     question: "Can I apply to be a guest?",
@@ -164,7 +164,7 @@ const audiences = [
     <div class="shell">
       <SectionIntro eyebrow="Watch &amp; follow" title="Subscribe on YouTube now. Audio directories follow with episode one." />
       <p class="lede">
-        The channel is live at <strong>{siteConfig.podcastYoutubeHandle}</strong>. Spotify and Apple Podcasts will go live with episode one, we are not publishing placeholder directory URLs. Prefer email? Join <strong>{siteConfig.newsletterName}</strong> for one note when the feed is ready.
+        The channel is live at <strong>{siteConfig.podcastYoutubeHandle}</strong>. Spotify and Apple Podcasts will go live with episode one, we are not publishing placeholder directory URLs. Prefer email? Join <strong>the {siteConfig.newsletterName} newsletter</strong> for one note when the feed is ready.
       </p>
       <div class="subscribe-buttons">
         <a
@@ -178,7 +178,7 @@ const audiences = [
           <span>{siteConfig.podcastYoutubeHandle} · subscribe for new episodes</span>
         </a>
         <a class="subscribe-btn" href="/newsletter" data-cta="podcast-newsletter">
-          <strong>{siteConfig.newsletterName}</strong>
+          <strong>{siteConfig.newsletterName} newsletter</strong>
           <span>One email when the audio feed launches</span>
         </a>
         <a class="subscribe-btn" href="/podcast-guest-application" data-cta="podcast-guest-card">

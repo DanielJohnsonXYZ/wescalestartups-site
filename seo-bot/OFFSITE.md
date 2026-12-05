@@ -1,8 +1,8 @@
 # Off-site lane tracker (both sites)
 
-One row per off-site target that AI answers or SERPs cite for buyer prompts. Every run that ships no site change moves at least one row forward one status. The bot drafts; Daniel sends, submits or edits. Never submit, send, post or create accounts from the bot.
+One row per off-site target that AI answers or SERPs cite for buyer prompts. Every run that ships no site change moves at least one row forward one status. Since 2026-12-05 (Daniel's approval) the bot fills in and submits free directory, listing, profile-review and correction forms itself, using only facts from the task brief, /pricing and the live site. It stops and hands over at a CAPTCHA, payment, account creation or sign-in, or a missing fact. It never sends emails or DMs, posts, or requests reviews.
 
-Status: idea / researched / draft ready / with Daniel / live / declined. Facts in any draft come only from the task brief and wescalestartups.com/pricing.
+Status: idea / researched / draft ready / submitted / with Daniel / live / declined. Facts in any draft come only from the task brief and wescalestartups.com/pricing.
 
 | Target | URL | Why (which prompt or query cites it) | Status | Next action | Last touched |
 | --- | --- | --- | --- | --- | --- |

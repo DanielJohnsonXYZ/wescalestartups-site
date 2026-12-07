@@ -7,13 +7,12 @@ Search verdicts need 3 weeks, citation verdicts 4. Judge on: non-brand clicks to
 | Run | Site | Page | Change (commit) | Baseline (short) | Search review | Citation review |
 | --- | --- | --- | --- | --- | --- | --- |
 | 54 | WSS | /about | working-with-WSS section, 15 years (`6950d2b`) | 28d 2 clicks / 186 @5.0; Perplexity #5 absent | done (no effect) | 2026-12-11 |
-| 51 | WSS | /services/acquisition-system-build | buyer TL;DR, acquisition-system FAQ, meta (`2e84171`) | 0 clicks 28d, 52 impr @42.8; Perplexity #10 absent | done (no effect) | 2026-12-07 |
-| 55 | WSS | /facts/daniel-johnson (+ /workshops) | 15 years, quick facts, who-he-works-with FAQ (`303dd50`) | 28d 0 clicks / 14 @4.6; Perplexity #9 absent | 2026-12-07 | 2026-12-14 |
+| 55 | WSS | /facts/daniel-johnson (+ /workshops) | 15 years, quick facts, who-he-works-with FAQ (`303dd50`) | 28d 0 clicks / 14 @4.6; Perplexity #9 absent | done (no effect) | 2026-12-14 |
 | 52 | WSS | /services/fractional-cmo | how-to-choose TL;DR + FAQ, meta (`ba95d16`) | 0 clicks 28d, 114 impr @38.1; Perplexity #1 absent | done (no effect) | 2026-12-08 |
 | 53 | WSS | /about/daniel | who-he-advises section (`4b93a79`) | 28d 8 clicks / 158 @3.9; Perplexity #9 absent | done (no effect) | 2026-12-09 |
 | 56 | WSS | /insights (hub) | provider answer under hero, title/meta (`862e811`) | 28d 0 clicks / 124 @18.7 | 2026-12-09 | 2026-12-16 |
 | 57 | WSS | /insights/b2b-saas-gtm-strategy | PLG scaling section + FAQ (`bfef448`) | 90d 0 clicks / 33 @14.3 | 2026-12-11 | 2026-12-18 |
-| 58 | WSS | /founder-led-growth | priced "where to start" + handoff guide link (`8acdf8c`) | 28d 0 impr | 2026-12-14 | 2026-12-21 |
+| 58 | WSS | /founder-led-growth | priced "where to start" + handoff guide link (`8acdf8c`) | 28d 0 impr | done (insufficient volume) | 2026-12-21 |
 | 59 | WSS | / | founder story 15 years (`94316df`) | 28d 21 clicks / 1,368 @16.0; organic book_call 2 | 2026-12-16 | 2026-12-23 |
 | 60 | WSS | /pricing | cost-comparison FAQ + UK cost guide link (`ebb54bb`) | 28d 0 clicks / 100 @10.9; Perplexity #4 absent | 2026-12-18 | 2026-12-25 |
 | 61 | WSS | /insights/when-to-hire-fractional-cmo | three-way title, meta, opening (`2044047`) | 28d 0 clicks / 30 @4.2; Series A question 14 @2.0 | 2026-12-21 | 2026-12-28 |

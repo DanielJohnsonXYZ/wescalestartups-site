@@ -8,7 +8,6 @@ Search verdicts need 3 weeks, citation verdicts 4. Judge on: non-brand clicks to
 | --- | --- | --- | --- | --- | --- | --- |
 | 54 | WSS | /about | working-with-WSS section, 15 years (`6950d2b`) | 28d 2 clicks / 186 @5.0; Perplexity #5 absent | done (no effect) | 2026-12-11 |
 | 55 | WSS | /facts/daniel-johnson (+ /workshops) | 15 years, quick facts, who-he-works-with FAQ (`303dd50`) | 28d 0 clicks / 14 @4.6; Perplexity #9 absent | done (no effect) | 2026-12-14 |
-| 52 | WSS | /services/fractional-cmo | how-to-choose TL;DR + FAQ, meta (`ba95d16`) | 0 clicks 28d, 114 impr @38.1; Perplexity #1 absent | done (no effect) | 2026-12-08 |
 | 53 | WSS | /about/daniel | who-he-advises section (`4b93a79`) | 28d 8 clicks / 158 @3.9; Perplexity #9 absent | done (no effect) | 2026-12-09 |
 | 56 | WSS | /insights (hub) | provider answer under hero, title/meta (`862e811`) | 28d 0 clicks / 124 @18.7 | 2026-12-09 | 2026-12-16 |
 | 57 | WSS | /insights/b2b-saas-gtm-strategy | PLG scaling section + FAQ (`bfef448`) | 90d 0 clicks / 33 @14.3 | 2026-12-11 | 2026-12-18 |

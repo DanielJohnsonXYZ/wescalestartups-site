@@ -929,6 +929,25 @@ export const testimonials = [
     role: "Paid founder advisory",
     company: "GrowthMentor review",
     result: "End-to-end GTM clarity"
+  },
+  // Added 2026-12-09 from public GrowthMentor reviews (Daniel's request).
+  {
+    category: "advisory" as const,
+    quote:
+      "Daniel helped me see that the real bottleneck isn't more channels; it's sharper messaging and offers. Once those are clear, LinkedIn and networking have something solid to land. Direct, useful, and changed what I'm working on next.",
+    name: "Pavlos Tsaousakis",
+    role: "Founder mentoring session",
+    company: "GrowthMentor review",
+    result: "Messaging and offer before channels"
+  },
+  {
+    category: "advisory" as const,
+    quote:
+      "Daniel taught me everything about B2B for MAG Consulting, we talked about how to target better, and get to a better conversion. I left with a clear plan for selling to companies.",
+    name: "Gabi Balbuena",
+    role: "Founder mentoring session",
+    company: "GrowthMentor review",
+    result: "B2B targeting and conversion plan"
   }
 ] as const;
 

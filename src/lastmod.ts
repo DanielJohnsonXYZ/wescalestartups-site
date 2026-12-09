@@ -55,7 +55,7 @@ export const staticPathLastModified: Partial<Record<string, string>> = {
   "/services": "2026-11-16",
   "/start-here": "2026-08-27",
   "/terms": "2026-08-19",
-  "/testimonials": "2026-11-01",
+  "/testimonials": "2026-12-09",
   "/when-growth-plateaus": "2026-12-03",
   "/services/90-day-growth-sprint": "2026-11-10",
   "/services/acquisition-system-build": "2026-11-10",

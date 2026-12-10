@@ -112,6 +112,7 @@ export const GET: APIRoute = async () => {
       // by the spread below and has to be listed explicitly. It renders
       // index,follow, so leaving it out was a discovery gap, not a decision.
       "/resources/category-reframe",
+      "/resources/saas-growth-investment-calculator",
       ...leadMagnets.map((m) => m.href)
     ])
   ].filter(isFinalSitemapPath);

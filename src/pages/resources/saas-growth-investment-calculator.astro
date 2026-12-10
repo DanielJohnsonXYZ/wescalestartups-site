@@ -1,0 +1,99 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { buildBreadcrumbSchema } from "../../lib/schema";
+
+const path = "/resources/saas-growth-investment-calculator";
+const breadcrumbs = [{ name: "Home", path: "/" }, { name: "Resources", path: "/resources" }, { name: "SaaS growth investment calculator", path }];
+const replay = "https://www.youtube.com/watch?v=DZcU1PDHFoY";
+const calculator = "https://docs.google.com/spreadsheets/d/1g0B8Ett4Dy4MglUGIuS_WbDdrTd2IbWlMJJFm55o_34/edit";
+const handout = "https://drive.google.com/file/d/1U0lHZ2ZyQQGP5dMNBBHEe1drcwog45a8/view";
+const scenarios = [
+  { name: "Keep the current plan", spend: "No incremental spend", arr: "£1.83m", contribution: "Baseline" },
+  { name: "Invest more in ads", spend: "£180k", arr: "£1.99m", contribution: "−£84k" },
+  { name: "Hire a salesperson", spend: "£105k", arr: "£2.06m", contribution: "−£34k" }
+];
+---
+<BaseLayout
+  title="SaaS Growth Investment Calculator & Free Webinar | WSS"
+  description="Compare paid acquisition and sales hiring using a free SaaS growth calculator, a worked £1.2m ARR example and a fundraising-readiness webinar."
+  path={path}
+  breadcrumbItems={breadcrumbs}
+  schema={buildBreadcrumbSchema(breadcrumbs)}
+  lastUpdated="2026-12-10"
+>
+  <section class="page-hero">
+    <div class="shell webinar-shell">
+      <p class="eyebrow">Free resource / We Scale Startups × AI Accounts</p>
+      <h1>More ads or a sales hire? <em>Run the numbers first.</em></h1>
+      <p>Growing ARR is not the same as building a sustainable business. Compare two growth investments, understand the economics behind them and decide what evidence you need before committing budget.</p>
+      <div class="hero-actions">
+        <a class="button button-dark" href={calculator} data-resource-link data-cta="webinar-calculator">Open the free calculator →</a>
+        <a class="button button-light" href={replay} data-cta="webinar-replay">Watch the webinar →</a>
+      </div>
+      <p class="webinar-note">No WSS sign-up required. Make your own copy of the spreadsheet to change the assumptions.</p>
+    </div>
+  </section>
+  <section class="section section-alt">
+    <div class="shell webinar-shell">
+      <p class="eyebrow">The worked example</p>
+      <h2>Three choices for a £1.2m ARR SaaS company.</h2>
+      <p>In our fictional example, both additional investments increase year-end ARR but neither recovers its additional cost from incremental gross profit in the first year.</p>
+      <div class="webinar-table" tabindex="0" aria-label="Illustrative scenario comparison">
+        <table>
+          <thead><tr><th scope="col">Scenario</th><th scope="col">Extra spend</th><th scope="col">Exit ARR</th><th scope="col">Year-one incremental gross profit less extra cost</th></tr></thead>
+          <tbody>{scenarios.map(s => <tr><th scope="row">{s.name}</th><td>{s.spend}</td><td>{s.arr}</td><td>{s.contribution}</td></tr>)}</tbody>
+        </table>
+      </div>
+      <p class="webinar-note">Illustrative rounded model outputs, not forecasts, cash flow or investment returns. Change the assumptions to reflect your own business.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="shell webinar-shell">
+      <p class="eyebrow">Watch and apply</p>
+      <h2>How to prove your SaaS is ready to raise.</h2>
+      <p>Daniel Johnson (We Scale Startups) and Anna Stafford (<a href="https://www.aiaccounts.co.uk/">AI Accounts</a>) walk through a single SaaS business, connecting growth decisions to financial evidence. Recorded 3 December 2026, 53 minutes.</p>
+      <div class="hero-actions">
+        <a class="button button-dark" href={replay} data-cta="webinar-watch-full">Watch the full recording →</a>
+        <a class="button button-light" href={handout} data-resource-link data-cta="webinar-slides">Get the PDF slides →</a>
+      </div>
+      <h3>What you will learn</h3>
+      <ul class="webinar-list">
+        <li>Calculate gross-margin CAC payback and understand why retention matters.</li>
+        <li>Compare acquisition spending with hiring, pricing and expansion.</li>
+        <li>Separate exit ARR, recognised revenue, profit and cash.</li>
+        <li>Stress-test acquisition cost, sales ramp and churn before scaling.</li>
+        <li>Build evidence for investors using customer cohorts, channel economics and a downside cash forecast.</li>
+      </ul>
+      <h3>Use the calculator with your own numbers</h3>
+      <ol class="webinar-list">
+        <li>Make a copy of the spreadsheet and enter your current assumptions.</li>
+        <li>Compare the baseline with additional ads and sales hiring.</li>
+        <li>Test worst-case assumptions and check the first-year contribution alongside ARR.</li>
+        <li>Choose what to test next, and agree how your team will measure the result.</li>
+      </ol>
+      <p>The calculator supports revenue and contribution modelling. It is not a cash-flow forecast; reconcile the results with your own financial model.</p>
+    </div>
+  </section>
+  <section class="section section-alt">
+    <div class="shell webinar-shell">
+      <p class="eyebrow">Next step</p>
+      <h2>Not sure which growth investment to make?</h2>
+      <p>We help post-PMF B2B SaaS and AI teams connect customer evidence, commercial data and experiments into one clear growth plan.</p>
+      <div class="hero-actions">
+        <a class="button button-dark" href="/book" data-cta="webinar-book-growth-diagnosis">Book a growth conversation →</a>
+        <a class="button button-light" href="/resources">Explore more growth resources →</a>
+      </div>
+      <p class="webinar-note">For finance and accounting support, visit <a href="https://www.aiaccounts.co.uk/">AI Accounts</a>.</p>
+    </div>
+  </section>
+</BaseLayout>
+<style>
+  .webinar-shell { max-width: 980px; }
+  .webinar-note { font-size: .875rem; margin-top: 1rem; }
+  .webinar-table { overflow-x: auto; margin: 1.5rem 0; }
+  .webinar-table table { width: 100%; border-collapse: collapse; min-width: 580px; }
+  .webinar-table th, .webinar-table td { padding: .85rem; border-bottom: 1px solid currentColor; text-align: left; vertical-align: top; }
+  .webinar-list { padding-inline-start: 1.5rem; line-height: 1.7; }
+  .webinar-list li { margin-bottom: .4rem; }
+  h3 { margin-top: 2rem; }
+</style>

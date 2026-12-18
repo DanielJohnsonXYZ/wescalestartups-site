@@ -8,14 +8,19 @@
     "Diagnosed where acquisition cost was leaking before changing any campaigns",
     "Split the audience into customer segments and rebuilt the paid account structure around them",
     "Added landing-page routing so each segment reached a page written for it",
-    "Reallocated spend between channels using cohort data"
+    "Moved spend into six stronger campaigns, down from eleven, using cohort data"
   ],
   "results": [
     "Customer acquisition cost down 35% in eight weeks",
+    "Conversion from paid click to activated customer up 28%",
     "The gain came from account structure and routing, with no new creative push",
     "The client's team kept the rebuilt account structure and the routing"
   ],
-  "services": ["Paid acquisition", "Segmentation", "Landing-page routing"],
+  "services": [
+    "Paid acquisition",
+    "Segmentation",
+    "Landing-page routing"
+  ],
   "systemsCreated": [
     "Segment-based paid account structure",
     "Landing-page routing by segment"

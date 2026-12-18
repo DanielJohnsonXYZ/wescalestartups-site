@@ -1,0 +1,35 @@
+{
+  "title": "B2B SaaS: A Weekly GTM Rhythm the Team Could Run",
+  "client": "B2B SaaS (client not named)",
+  "sector": "B2B SaaS",
+  "engagementPeriod": "Five months, one day a week",
+  "summary": "Fractional CMO work for a seed-stage B2B SaaS company with real revenue and uneven pipeline. A weekly rhythm, one ICP story and named owners replaced ad hoc campaigns, and the company made its first growth hire with a documented playbook.",
+  "challenge": "Pipeline was lumpy and the team was busy. Content, paid and outbound were all running, with no shared picture of what was working. The founder still rewrote landing copy every week and sat in on most demo calls, so decisions queued behind one person.",
+  "work": [
+    "Spent the first month finding the constraint: conversion and message fit, not top-of-funnel volume",
+    "Set up a weekly scorecard and an experiment backlog with a named owner for each test",
+    "Wrote one ICP story and used it across the site, outbound and sales material",
+    "Stopped weak tests, tightened demo positioning and documented the rhythm for a first growth hire"
+  ],
+  "results": [
+    "Median sales cycle down 18% against the previous quarter, same segment",
+    "Experiments shipped each month rose from 3 to 7, each with an owner and a stop rule",
+    "Founder time on go-to-market down about 35%, estimated from a calendar audit",
+    "First dedicated growth hire made with a documented playbook"
+  ],
+  "services": [
+    "Fractional CMO",
+    "GTM operating rhythm",
+    "Positioning"
+  ],
+  "systemsCreated": [
+    "Weekly growth scorecard",
+    "Experiment backlog with owners and stop rules",
+    "Single ICP story for site, outbound and sales"
+  ],
+  "whyItMattered": "At seed stage the limit is often how fast the team can decide, and here every decision ran through the founder. A weekly rhythm with clear owners let the team choose and stop tests without waiting, and gave the first growth hire a working system to take over.",
+  "publishedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "order": 7,
+  "relatedOfferHref": "/services/fractional-cmo"
+}

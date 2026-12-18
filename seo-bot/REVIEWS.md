@@ -6,10 +6,9 @@ Search verdicts need 3 weeks, citation verdicts 4. Judge on: non-brand clicks to
 
 | Run | Site | Page | Change (commit) | Baseline (short) | Search review | Citation review |
 | --- | --- | --- | --- | --- | --- | --- |
-| 57 | WSS | /insights/b2b-saas-gtm-strategy | PLG scaling section + FAQ (`bfef448`) | 90d 0 clicks / 33 @14.3 | done (no effect) | 2026-12-18 |
 | 58 | WSS | /founder-led-growth | priced "where to start" + handoff guide link (`8acdf8c`) | 28d 0 impr | done (insufficient volume) | 2026-12-21 |
 | 59 | WSS | / | founder story 15 years (`94316df`) | 28d 21 clicks / 1,368 @16.0; organic book_call 2 | done (no effect) | 2026-12-23 |
-| 60 | WSS | /pricing | cost-comparison FAQ + UK cost guide link (`ebb54bb`) | 28d 0 clicks / 100 @10.9; Perplexity #4 absent | 2026-12-18 | 2026-12-25 |
+| 60 | WSS | /pricing | cost-comparison FAQ + UK cost guide link (`ebb54bb`) | 28d 0 clicks / 100 @10.9; Perplexity #4 absent | done (no effect) | 2026-12-25 |
 | 61 | WSS | /insights/when-to-hire-fractional-cmo | three-way title, meta, opening (`2044047`) | 28d 0 clicks / 30 @4.2; Series A question 14 @2.0 | 2026-12-21 | 2026-12-28 |
 | 62 | djx | /resources/fractional-cmo-vs-full-time-cmo/ | year-one cost title/meta/TL;DR, NI 15%, director FAQ (`76b0dea`) | 28d 0 clicks / 732 @12.7 | 2026-12-22 | 2026-12-29 |
 | 63 | djx | /resources/fractional-cmo-vs-agency/ | cost-and-fit title/meta/TL;DR, WSS pricing link (`81c99cd`) | 28d 0 clicks / 141 @8.8; AI Mode + Perplexity #7 absent | 2026-12-23 | 2026-12-30 |

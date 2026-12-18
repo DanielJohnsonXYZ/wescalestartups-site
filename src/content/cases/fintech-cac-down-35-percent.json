@@ -1,0 +1,28 @@
+{
+  "title": "Fintech: CAC Down 35% in Eight Weeks",
+  "client": "Fintech (client not named)",
+  "sector": "Fintech",
+  "summary": "Customer acquisition cost fell 35% in eight weeks for a fintech client after the paid accounts were rebuilt around customer segments and each segment was routed to its own landing page.",
+  "challenge": "Customer acquisition cost had risen to the point where it hurt unit economics. The paid accounts treated different kinds of customer as one audience, so spend was averaged across people with very different value to the business.",
+  "work": [
+    "Diagnosed where acquisition cost was leaking before changing any campaigns",
+    "Split the audience into customer segments and rebuilt the paid account structure around them",
+    "Added landing-page routing so each segment reached a page written for it",
+    "Reallocated spend between channels using cohort data"
+  ],
+  "results": [
+    "Customer acquisition cost down 35% in eight weeks",
+    "The gain came from account structure and routing, with no new creative push",
+    "The client's team kept the rebuilt account structure and the routing"
+  ],
+  "services": ["Paid acquisition", "Segmentation", "Landing-page routing"],
+  "systemsCreated": [
+    "Segment-based paid account structure",
+    "Landing-page routing by segment"
+  ],
+  "whyItMattered": "When acquisition cost climbs, teams usually commission more creative or change agency. Here the cause sat in how the accounts were built. Fixing the structure first meant the client paid less for each customer and kept a set-up their own team could run.",
+  "publishedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "order": 6,
+  "relatedOfferHref": "/services/90-day-growth-sprint"
+}
